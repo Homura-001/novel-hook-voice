@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说开局与去 AI 味"
+  short_description: "从一句设定写出能追读的开篇，精修小说对白和叙述，按检测报告复核改稿"
+  default_prompt: "用 $novel-hook-voice 处理下面的小说素材：只有设定就写一个让人想翻页的开局，已有正文就保留人物和剧情，去掉套话与重复解释。"
